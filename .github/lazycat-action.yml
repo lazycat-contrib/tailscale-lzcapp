@@ -25,12 +25,12 @@ images:
     tag_regex: '^v?\d+\.\d+\.\d+$'
     version_regex: '^v?(?P<version>\d+\.\d+\.\d+)$'
     delivery:
-      mode: mirror
+      mode: lazycat
       require_digest_match: true
 
 stores:
   official:
-    enabled: false
+    enabled: true
   private:
     enabled: true
     skip_if_version_exists: true
