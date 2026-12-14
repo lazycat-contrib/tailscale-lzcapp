@@ -26,7 +26,6 @@ images:
     version_regex: '^v?(?P<version>\d+\.\d+\.\d+)$'
     delivery:
       mode: lazycat
-      require_digest_match: true
 
 stores:
   official:

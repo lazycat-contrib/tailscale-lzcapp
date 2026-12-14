@@ -1,4 +1,4 @@
-name: Publish to MiaoMiao Store
+name: Publish to LazyCat Stores
 
 on:
   pull_request:
