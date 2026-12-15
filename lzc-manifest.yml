@@ -9,8 +9,8 @@ application:
 services:
   tailscale:
     # tailscale/tailscale:v1.98.4
-    # upstream: docker.io/tailscale/tailscale:v1.106.5
-    image: registry.lazycat.cloud/czyt/tailscale/tailscale:a03c67b8d12bc8a7
+    # upstream: docker.io/tailscale/tailscale:v1.106.6
+    image: registry.lazycat.cloud/czyt/tailscale/tailscale:e557dd9c8458bda8
     environment:
       - TS_STATE_DIR=/var/lib/tailscale
       - TS_AUTHKEY={{ .U.ts_auth_key }}
